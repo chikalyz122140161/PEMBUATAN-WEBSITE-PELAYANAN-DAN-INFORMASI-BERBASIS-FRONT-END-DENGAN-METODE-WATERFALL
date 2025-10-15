@@ -1,0 +1,251 @@
+.bg-blue {
+  background-color: rgba(0, 75, 141, 1)
+}
+
+
+.contact-box {
+  padding: 20px;
+  text-align: left;
+  margin-left: 20%;
+}
+
+.card-img-top {
+  flex: 1;
+  width: 100%;
+  object-fit: cover;
+}
+
+.image-box {
+  flex: 0 0 500px;
+  overflow: hidden;
+  position: relative;
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.title-box {
+  padding: 20px;
+  font-weight: bold;
+  font-size: 20px;
+  background: white;
+  border-radius: 0;
+  box-shadow: none;
+  flex: 0 0 auto;
+}
+
+.card-text {
+  font-weight: normal;
+}
+
+.card {
+  width: 400px;
+  text-align: center;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  background: white;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-container {
+  display: flex;
+  align-items: stretch;
+  gap: 40px;
+  flex-wrap: nowrap;
+  justify-content: center;
+  padding: 40px;
+}
+
+@media (max-width: 900px) {
+  .card-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+.input-container {
+  max-width: 400px;
+  margin: 50px auto;
+  background: white;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.input-title {
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.form {
+  padding: 20px;
+  text-align: center;
+  font-size: 18px;
+}
+
+.form label {
+  display: block;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+.form input[type="text"] {
+  width: 80%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.captch {
+  display: inline-block;
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 10px;
+  font-size: 14px;
+  color: #333;
+}
+
+.captcha img {
+  vertical-align: middle;
+
+  .captcha input[type="checkbox"] {
+    margin-right: 8px;
+    transform: scale(1.2);
+  }
+}
+
+.info-panel {
+  border: 1px solid #d0d0d0;
+  background: #f3f3f3;
+  padding: 34px;
+  border-radius: 4px;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.02) inset;
+}
+
+.quick-info .circle {
+  width: 120px;
+  height: 120px;
+  background-color: rgba(0, 75, 141, 1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 20px;
+  flex-shrink: 0;
+  margin-right: 28px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.06);
+}
+
+.circle svg {
+  width: 60%;
+  height: 60%;
+}
+
+.quick-info .col-md-6 {
+  padding: 18px 24px;
+}
+
+.quick-info .col-md-6 {
+  border-right: 1px solid #e6e6e6;
+}
+
+.quick-info .col-md-6:nth-child(2n) {
+  border-right: none;
+}
+
+@media (max-width: 767.98px) {
+  .info-panel { padding: 20px; }
+  .quick-info .col-md-6 {
+    border-right: none;
+    border-bottom: 1px solid #e6e6e6;
+    padding-bottom: 18px;
+    margin-bottom: 8px;
+  }
+  .quick-info .col-md-6:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+  }
+}
+.hero-section {
+  position: relative;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: url('../img/Header icon.png') no-repeat center center;
+  background-size: cover;
+}
+
+.blur-box {
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 30px 40px;
+  display: inline-block;
+}
+
+.btn-carousel {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: rgba(0,0,0,0.3);
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.btn-carousel svg {
+  width: 24px;
+  height: 24px;
+  fill: white;
+}
+
+.btn-carousel:hover {
+  background-color: rgba(0,0,0,0.6);
+  transform: translateY(-50%) scale(1.1);
+}
+
+.card-container .card:first-child .image-box img {
+  object-fit: cover;
+  object-position: center center; /* crop left/right */
+}
+
+.card-container .card:last-child .image-box img {
+  object-fit: cover;
+  object-position: center center; /* adjust if needed */
+}
+
+#berita h2 {
+  font-weight: bold;
+  color: #000000;
+}
+
+#berita .card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+
+.quick-info a { color: #0b63d6; text-decoration: none; }
+.quick-info a:hover { text-decoration: underline; }
+.quick-info h5 { margin-bottom: 6px; }
+.quick-info p { margin: 0; line-height: 1.5; }

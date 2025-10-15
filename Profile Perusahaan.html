@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PERUMDAM TIRTA AGUNG KAB.OKI</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff;
+      padding: 20px;
+    }
+    .org-chart {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 30px;
+    }
+    .box {
+      border: 1px solid #333;
+      padding: 10px 20px;
+      border-radius: 6px;
+      text-align: center;
+      font-weight: bold;
+      background: #f9f9f9;
+    }
+    .row {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .head {
+      margin-bottom: 30px;
+    }
+    .unit {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      justify-content: center;
+      border-top: 2px solid #000; /* hanya garis atas untuk Kepala Unit */
+      padding-top: 20px;
+      margin-top: 10px;
+    }
+    .unit .box {
+      border: 1px solid #000; /* kotak unit juga hitam */
+      font-size: 14px;
+      width: 150px;
+      background: #fff;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm w-100" style="width:100vw; left:0; right:0; position:relative;">
+    <div class="container-fluid px-4">
+      <!-- Logo + Brand -->
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="img/logo.jpg" alt="Logo" width="40" class="me-2">
+        <div class="d-flex flex-column">
+          <span class="fw-bold" style="line-height:1;">PERUMDAM TIRTA AGUNG</span>
+          <small class="text-muted" style="line-height:1;">Kabupaten Ogan Komering Ilir</small>
+        </div>
+      </a>
+
+    <!-- Button Toggle (untuk mobile) -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menu Navbar -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#cek-tagihan">Tagihan</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#informasi">Informasi</a></li>
+        <li class="nav-item"><a class="nav-link" href="berita.html">Berita</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#lokasi">Lokasi</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+
+    <!-- Image & Flowing Text Section -->
+    <section class="bg-light d-flex align-items-center" style="min-height:80vh; padding: 4vw 0;">
+      <div class="container">
+      <div class="row justify-content-center">
+      <div class="col-12 text-center">
+      <h2 class="fw-bold mb-5 text-center" style="font-size:2.8rem;">Profile Perusahaan</h2>
+      <img src="img/house.jpg" alt="House" class="img-fluid mb-4" style="max-width: 500px; width:100%;">
+      </div>
+      <div class="col-12 d-flex flex-column justify-content-center align-items-center">
+      <div style="max-width:800px; text-align:center;">
+        <p>
+        Perusahaan Umum Daerah Air Minum (Perumdam) Tirta Agung Kabupaten Ogan Komering Ilir merupakan Badan Usaha Milik Daerah (BUMD) yang bergerak di bidang penyediaan, pengelolaan, dan distribusi air minum bagi masyarakat Kabupaten Ogan Komering Ilir. Perusahaan ini beralamat di Jl. Demang Hamid Kel. Paku Kec, Kota Kayu Agung, Kab. Ogan Komering Ilir, Sumatera Selatan. Sebagai penyedia layanan air bersih, Perumdam Tirta Agung memiliki peran penting dalam meningkatkan taraf hidup masyarakat dengan menyediakan air bersih yang aman, terjangkau, dan berkelanjutan.
+        </p>
+        <p>
+        Perumdam Air Minum Tirta Agung didirikan berdasarkan Peraturan Daerah Kabupaten Ogan Komering Ilir Nomor 4 Tahun 2014. Awalnya, PDAM dibentuk untuk memenuhi kebutuhan dasar masyarakat akan air bersih. Seiring perkembangan dan kebutuhan masyarakat yang semakin meningkat, perusahaan ini terus melakukan pembenahan, baik dari sisi infrastruktur, sumber daya manusia, maupun pelayanan pelanggan. Transformasi dari PDAM menjadi Perumdam Tirta Agung merupakan bagian dari upaya meningkatkan profesionalisme, transparansi, serta akuntabilitas dalam pengelolaan air minum di Kabupaten Ogan Komering Ilir.
+        </p>
+      </div>
+      </div>
+      </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="row justify-content-between align-items-start">
+          <!-- Visi -->
+          <div class="col-md-5 mb-4 text-start">
+            <h3 class="fw-bold mb-3">Visi</h3>
+            <p class="text-start"></p>
+              Menjadi perusahaan daerah air minum terdepan di Indonesia yang menyediakan pelayanan air bersih berkualitas tinggi, terjangkau, dan berkelanjutan untuk meningkatkan kualitas hidup masyarakat.
+            </p>
+          </div>
+          <!-- Misi -->
+          <div class="col-md-6 mb-4 text-start">
+            <h3 class="fw-bold mb-3">Misi</h3>
+            <ol class="text-start"></ol>
+              <li>Menyediakan air bersih yang memenuhi standar kualitas kesehatan dan keamanan.</li>
+              <li>Memperluas jangkauan distribusi air bersih ke seluruh wilayah Kabupaten Ogan Komering Ilir.</li>
+              <li>Memberikan pelayanan pelanggan yang optimal dengan pemanfaatan teknologi terkini.</li>
+              <li>Mengelola sumber daya air secara berkelanjutan dan ramah lingkungan.</li>
+              <li>Mengembangkan sumber daya manusia yang kompeten dan profesional di bidang pengelolaan air minum.</li>
+              <li>Menjalin kemitraan strategis dengan berbagai pihak dalam rangka pengembangan perusahaan.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-light d-flex align-items-center" style="min-height:80vh; padding: 4vw 0;">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-12 text-center">
+            <h3 class="fw-bold mb-5 text-center" style="font-size:1.9rem;">Struktur Organisasi Perusahaan</h3>
+        <!-- Struktur Organisasi Diagram -->
+        <div class="org-chart">
+          <!-- Dewan Pengawas & Direktur -->
+          <div class="row">
+            <div class="box">Dewan Pengawas<br><small>Pratama Suryadi, SP</small></div>
+            <div class="box">Direktur<br><small>Marill Afrianto, ST</small></div>
+          </div>
+
+          <!-- Sekretariat & SPI -->
+          <div class="row">
+            <div class="box">Sekretariat Dewan Pengawas<br><small>Ahmad, SE</small></div>
+            <div class="box">SPI Administrasi & Keuangan<br><small>Ayu Utami Resoi, S.Pi</small></div>
+            <div class="box">SPI Teknik<br><small>Rina Sri Julianti, SE</small></div>
+          </div>
+
+          <!-- Adm & Keuangan -->
+          <div class="row">
+            <div class="box">
+              Kabag Adm & Keuangan<br><small>Mela Gusvita, S.Pd</small>
+              <div class="unit">
+                <div class="box">Kas Umum<br><small>Sefty Aulyanti, ST</small></div>
+                <div class="box">Kas Keuangan<br><small>Siska Martina, ST</small></div>
+                <div class="box">Kas Langganan<br><small>Danny Putra Setiawan, S.Sos</small></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Teknik -->
+          <div class="row">
+            <div class="box">
+              Kabag Teknik<br><small>Deffrian Sah Pratama, SE</small>
+              <div class="unit">
+                <div class="box">Kas Produksi<br><small>Abdul Gofar, SH</small></div>
+                <div class="box">Kas Distribusi<br><small>Jauhari</small></div>
+                <div class="box">Kas Perencanaan<br><small>Aditya Rosadi, SE</small></div>
+              </div>
+            </div>
+          </div>
+              </div>
+            </section>
+
+      <!-- Spacer before footer -->
+      <div style="height:40px;"></div>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!-- Footer -->
+    <footer class="bg-blue text-white py-3">
+      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+
+        <!-- Contact Info -->
+        <div class="contact-box mb-2 mb-md-0 text-center text-md-start">
+          <div>Contact Us</div>
+          <div>- Call Center 0712-324491</div>
+          <div>- WA 0896-8558-8080</div>
+          <div>JL.DEMANG HAMID KEL.</div>
+          <div>PAKU</div>
+        </div>
+
+        <!-- Social Links -->
+        <div class="social-links text-center text-md-end">
+          <a href="https://www.instagram.com/perumdam_tirtaagung" target="_blank" class="text-white me-2">
+            <i class="bi bi-instagram" style="font-size: 1.5rem;"></i>
+          </a>
+          <a href="https://www.facebook.com/yourprofile" target="_blank" class="text-white">
+            <i class="bi bi-facebook" style="font-size: 1.5rem;"></i>
+          </a>
+        </div>
+
+      </div>
+      <div class="container text-center mt-2">
+        <p class="mb-0">Copyright © 2025 PERUMDAM AIR MINUM TIRTA AGUNG KAB. OKI | All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- FAQ Modal -->
+    <div class="modal fade" id="faqModal" tabindex="-1" aria-labelledby="faqModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title fw-bold" id="faqModalLabel">FAQ — Pertanyaan yang Sering Diajukan</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+          </div>
+          <div class="modal-body">
+            <!-- Accordion with Q&A -->
+            <div class="accordion" id="faqAccordion">
+
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="headingOne">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                    1. Apa saja layanan yang tersedia di loket Perumdam Air Minum Tirta Agung?
+                  </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Layanan di loket meliputi:
+
+                    Pembayaran tagihan air.
+
+                    Pendaftaran sambungan baru.
+
+                    Pengaduan gangguan layanan.
+
+                    Permintaan pengecekan meter.
+
+                    Perubahan data pelanggan.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwo">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                    2. Loket buka pada hari dan jam berapa?
+                  </button>
+                </h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Loket pelayanan buka Senin – Jumat pukul 08.00 – 16.00 WIB (istirahat pukul 12.00 – 13.00 WIB).
+                    Sabtu, Minggu, dan hari libur nasional tutup.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="headingThree">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                    3. Dokumen apa saja yang perlu dibawa untuk mengurus sambungan baru?
+                  </button>
+                </h2>
+                <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Fotokopi KTP pemohon.
+
+                    Fotokopi KK.
+
+                    Fotokopi bukti kepemilikan atau sewa tempat tinggal.
+
+                    Mengisi formulir permohonan di loket.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFour">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                    4. Bagaimana prosedur pembayaran tagihan air di loket?
+                  </button>
+                </h2>
+                <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    <p>1. Datang ke loket pelayanan.</p>
+                    <p>2. Sebutkan atau tunjukkan nomor pelanggan.</p>
+                    <p>3. Petugas akan mencetak tagihan.</p>
+                    <p>4. Lakukan pembayaran sesuai nominal yang tertera.</p>
+                    <p>5. Simpan bukti pembayaran.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFive">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                    5. Apakah bisa mengurus pengaduan langsung di loket?
+                  </button>
+                </h2>
+                <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Ya. Pelanggan dapat menyampaikan pengaduan terkait:
+
+                    Gangguan aliran air.
+
+                    Meter air rusak atau tidak berfungsi.
+
+                    Tagihan tidak sesuai.
+                    Petugas akan mencatat dan menindaklanjuti sesuai prosedur.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="headingSix">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
+                    6. Apakah ada biaya administrasi untuk pembayaran di loket?
+                  </button>
+                </h2>
+                <div id="collapseSix" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Tidak ada biaya tambahan. Pelanggan hanya membayar sesuai tagihan yang tertera.
+                  </div>
+                </div>
+              </div>
+
+
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="headingSeven">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSeven" aria-expanded="false" aria-controls="collapseSeven">
+                    7. Apakah bisa diwakilkan?
+                  </button>
+                </h2>
+                <div id="collapseSeven" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Bisa. Pihak yang mewakili harus membawa:
+                    <p>Fotokopi KTP pemilik sambungan.</p>
+                    <p>Nomor pelanggan atau bukti tagihan.</p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+            <!-- /.accordion -->
+          </div>
+
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script> <!-- optional custom js -->
+  </body>
+</html>
